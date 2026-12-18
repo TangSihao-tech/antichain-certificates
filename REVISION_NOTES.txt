@@ -1,0 +1,45 @@
+REVISION NOTES -- 2026-09-16
+============================
+
+1. Certificate 03
+   Added the exact strong-distance inequality used in the manuscript, included
+   it in the final verification condition, and added the exact rational
+   comparison implying M<37. Added explicit verification messages.
+
+2. Certificate 02
+   Added -Log(2) to the endpoint denominator and a message identifying the
+   normalization convention. All birational-map and differential calculations
+   are unchanged.
+
+3. Manuscript
+   Repaired the single-backslash line break in the first reduction.
+   Removed the isolated "Put" before the second reduction.
+   Rephrased the duplicated "Thus Put" integral definition and its domain.
+   Repaired the height-bound sentence and stated its affine-point domain.
+   Identified Certificate 06H explicitly with the file beginning 06_.
+   Updated the computational-log provenance to match the final package.
+
+4. Final package status
+   Revised Magma Certificates 02 and 03 were rerun successfully. Their fresh
+   complete outputs are the root files
+
+       02_maps_height_david.log
+       03_first_lll.log.
+
+   The 02 log explicitly records the corrected denominator
+
+       0.81*M0^2 - 16 - log(2),
+
+   and the 03 log explicitly records the new strong-distance and final exact
+   comparison checks. Certificates 06H, 07, and 08 also have current root logs.
+   The final package contains only the current root sources and logs; no
+   obsolete-run subdirectory is included.
+
+5. Independent revision verifier
+   verify_revision.py remains as a supplementary independent Python/Arb check
+   of the revised 02/03 constants and inequalities. It does not replace the
+   full Magma executions. Its path reference has been synchronized with the
+   current root 03 log.
+
+All mathematical constants and the final enumeration range are unchanged.
+The integrity manifest excludes only itself.

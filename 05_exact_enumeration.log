@@ -1,0 +1,14 @@
+Magma version = 2 29 9
+============================================================
+WEB CERTIFICATE 05: EXACT ENUMERATION IN [-7,7]^4
+============================================================
+number checked = 50625
+zero vector handled separately = 1
+integral inverse images =
+<-1, 0, 1, 0, 1, -2, (-122 : -107 : 1)>
+<-1, 0, 2, 1, 0, -4, (5866 : 449206 : 1)>
+exceptional inverse-map points =
+<0, -1, 0, 0, (889/25 : 53588/125 : 1)>
+<1, 0, -2, -1, (5866 : -449207 : 1)>
+number of target points = 0
+CERTIFICATE 05 VERIFIED: NO TARGET INTEGER SOLUTIONS

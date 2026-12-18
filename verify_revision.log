@@ -1,0 +1,21 @@
+REVISION VERIFICATION: CERTIFICATES 02 AND 03
+Python version = 3.14.6
+python-flint version = 0.9.0
+FLINT version = 3.6.0
+working precision (decimal digits) = 300
+This output is NOT a rerun of Magma.
+source SHA-256: 0ab51253028004b4655dc2ba71e43b15b0eb1c82c12647abd4c40ecde26e383a 02_maps_height_david.m
+source SHA-256: 3340041e2794603d6e40ea8caec936048eb1551185de95ce76cdfde67c83c210 03_first_lll.m
+Certificate 03: current log squared distance matches current source = true
+Certificate 03: exact strong-distance gap = 7458651583052304198049256658341101449164082617855023404034831462994523915275720679666489054639119918899321652451357370873101793791173211652658065456026403132013911769143373597219754663454588548340762869144210215948097731569879560663199
+Certificate 03: delta_1 > 7*10^117 = true
+Certificate 03: log(10)<2.303 and log(7)>1.94 certified = true
+Certificate 03: 1103.379 < 0.81*37^2 exactly verified = true
+Certificate 03: M < 37, hence M <= 36
+Certificate 02: source includes -log(2) = true
+Certificate 02: corrected endpoint ratio = [0.99317850656754023347346147986343223330212235848074 +/- 2.72e-51]
+Certificate 02: corrected minus old endpoint ratio = [2.1247496346297149338e-233 +/- 4.95e-253]
+Certificate 02: 0.993 < corrected ratio < 0.994 certified = true
+REVISION VERIFICATION PASSED: EXACT INTEGER AND ARB CHECKS
+
+进程已结束，退出代码为 0

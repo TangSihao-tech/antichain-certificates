@@ -1,0 +1,24 @@
+Magma version = 2 29 9
+Elliptic Curve defined by y^2 + y = x^3 - 10713*x + 520204 over Rational Field
+the four stated points lie on E = true
+torsion subgroup =
+Abelian Group of order 1
+
+WARNING
+Class group unconditional proof is expensive.
+Hint: to obtain class group proven under GRH, input
+
+SetClassGroupBounds("GRH");
+before starting the current calculation.
+
+abstract Mordell-Weil group =
+Abelian Group isomorphic to Z + Z + Z + Z
+Defined on 4 generators (free)
+Magma-selected generators =
+[ (56954/529 : -9545969/12167 : 1), (7 : -668 : 1), (-122 : 106 : 1), (889/25 :
+-53713/125 : 1) ]
+number of abstract-group generators = 4
+number of defining relations = 0
+rank proved = true
+full group (saturation) proved = true
+CERTIFICATE 01A VERIFIED: FULL MORDELL-WEIL GROUP

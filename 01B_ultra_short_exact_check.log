@@ -1,0 +1,12 @@
+Magma version = 2 29 9
+relation 1 verified = true
+relation 2 verified = true
+relation 3 verified = true
+relation 4 verified = true
+change-of-basis matrix =
+[ 0 -1  1  1]
+[ 0  0  0 -1]
+[ 1  0 -1  0]
+[ 0  1  0  0]
+determinant = -1
+CERTIFICATE 01B VERIFIED: STATED POINTS FORM THE SAME BASIS

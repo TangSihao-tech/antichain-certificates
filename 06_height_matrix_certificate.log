@@ -1,0 +1,39 @@
+============================================================
+CERTIFICATE 06H: RIGOROUS HEIGHT-PAIRING LOWER BOUND
+============================================================
+Python version = 3.12.14
+arithmetic = exact integers/Fractions plus rational log bounds
+doublings = 4
+Silverman lower-side safety bound = 8
+Silverman upper-side safety bound = 8
+exact curve membership and group-law sanity checks passed
+Silverman lower-side magnitude = [7.8239616613560247609726053, 7.8239616613560247609726053]
+Silverman upper-side magnitude = [6.5060374405989081469177086, 6.5060374405989081469177086]
+two-sided canonical-height error constants rigorously verified
+canonical-height intervals after exact 4-fold doubling:
+  hhat(P1) = [4.2471265541395187683511235, 4.3096265541395187683511235]
+  hhat(P2) = [3.5014994472675637575284598, 3.5639994472675637575284598]
+  hhat(P3) = [3.5314402737785831145254826, 3.5939402737785831145254826]
+  hhat(P4) = [1.9669947579594669632526575, 2.0294947579594669632526575]
+height-pairing interval matrix (decimal display only):
+  [4.247126554139, 4.30962655414]  [-0.511092748085, -0.417342748084]  [2.753430130867, 2.847180130868]  [-0.690436593492, -0.596686593491]
+  [-0.511092748085, -0.417342748084]  [3.501499447267, 3.563999447268]  [1.186458640985, 1.280208640986]  [-1.174589657597, -1.080839657596]
+  [2.753430130867, 2.847180130868]  [1.186458640985, 1.280208640986]  [3.531440273778, 3.593940273779]  [-1.707560695096, -1.613810695095]
+  [-0.690436593492, -0.596686593491]  [-1.174589657597, -1.080839657596]  [-1.707560695096, -1.613810695095]  [1.966994757959, 2.02949475796]
+rigorous row-sum error rho = 0.171875000002
+rigorous row-sum error rho (exact) = 85937500001/500000000000
+leading principal minors of A_lower=C-rho*I:
+  D1 = 4.1065015541375  (exact rational value is positive)
+  D2 = 13.585938023320142733666866  (exact rational value is positive)
+  D3 = 10.259411640888920631451605  (exact rational value is positive)
+  D4 = 7.3257506120275119298194871  (exact rational value is positive)
+diagonal entries of A_lower^{-1}:
+  (A_lower^-1)_11 = 1.2386166983287601597933540
+  (A_lower^-1)_22 = 0.59588274897929018396759454
+  (A_lower^-1)_33 = 2.3922119965073238252531331
+  (A_lower^-1)_44 = 1.4004587630986081004536045
+rigorous infinity-norm quadratic constant = 0.41802315240456092724891791
+rigorous infinity-norm quadratic constant (exact) = 14651501224055023859638974109804626579833246124527/35049496995026167487783130968596493901000000000000
+RIGOROUS CONCLUSION: hhat(sum n_i P_i) >= c*max_i|n_i|^2 with c > 0.405
+RIGOROUS CONCLUSION: hhat(sum n_i P_i) >= 0.405*M^2
+CERTIFICATE 06H VERIFIED: RIGOROUS HEIGHT LOWER BOUND

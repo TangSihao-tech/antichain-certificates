@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite this certificate suite and the accompanying paper (arXiv:2609.28983)."
+type: software
+title: "Computational certificates for Antichain polynomials of products of chains and minuscule posets"
+authors:
+  - family-names: Chen
+    given-names: Xi
+  - family-names: Dong
+    given-names: Yuxian
+  - family-names: Tang
+    given-names: Sihao
+references:
+  - type: unpublished
+    title: "Antichain polynomials of products of chains and minuscule posets"
+    authors:
+      - family-names: Chen
+        given-names: Xi
+      - family-names: Dong
+        given-names: Yuxian
+      - family-names: Tang
+        given-names: Sihao
+    year: 2026
+    url: "https://arxiv.org/abs/2609.28983"
